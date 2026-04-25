@@ -25,9 +25,9 @@ export default function Footer() {
   };
 
   return (
-    <footer role="contentinfo" className="bg-neutral-900 text-neutral-400">
+    <footer role="contentinfo" className="bg-primary-950 text-neutral-400">
       {/* CTA Banner */}
-      <div className="bg-gradient-to-r from-accent to-accent-600">
+      <div className="bg-gradient-to-r from-accent to-orange-600">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -46,10 +46,10 @@ export default function Footer() {
           <button
             onClick={() => scrollTo("#contato")}
             aria-label="Ir para o formulário de contato"
-            className="flex items-center gap-2 bg-white text-accent font-bold px-8 py-4 rounded-xl hover:bg-neutral-100 transition-colors whitespace-nowrap shadow-xl"
+            className="flex items-center gap-3 bg-white text-primary-950 font-extrabold px-10 py-5 rounded-2xl hover:bg-neutral-50 transition-all shadow-soft-xl hover:scale-105 active:scale-95 whitespace-nowrap"
           >
             Solicitar Agora
-            <ArrowRight size={18} aria-hidden="true" />
+            <ArrowRight size={20} aria-hidden="true" />
           </button>
         </motion.div>
       </div>
@@ -148,27 +148,27 @@ export default function Footer() {
 
           {/* Coluna 4 - Atendimento */}
           <div>
-            <h3 className="font-display font-bold text-white text-sm uppercase tracking-wider mb-5">
+            <h3 className="font-display font-bold text-white text-xs uppercase tracking-widest mb-6">
               Atendimento
             </h3>
             <div className="space-y-4 text-sm">
-              <div className="flex items-center gap-2">
-                <span className="w-2 h-2 bg-green-400 rounded-full animate-pulse" aria-hidden="true" />
-                <span className="text-green-400 font-medium">Online agora</span>
+              <div className="flex items-center gap-2.5">
+                <span className="w-2.5 h-2.5 bg-green-500 rounded-full animate-pulse" aria-hidden="true" />
+                <span className="text-green-500 font-bold tracking-tight">Disponível 24h</span>
               </div>
-              <p>Segunda à Segunda</p>
-              <p className="text-white font-semibold text-lg">24 horas</p>
-              <p className="text-xs text-neutral-500">
+              <p className="text-neutral-300">Segunda à Segunda</p>
+              <p className="text-white font-extrabold text-2xl tracking-tight">24 HORAS</p>
+              <p className="text-xs text-neutral-500 leading-relaxed">
                 Agendamento com hora marcada.
                 <br />
-                Ligamos em até 30 minutos.
+                Retorno em até 30 minutos.
               </p>
               <a
                 href="tel:+551150523563"
-                className="inline-flex items-center gap-2 mt-4 bg-accent/10 border border-accent/30 text-accent px-4 py-2 rounded-xl text-sm font-semibold hover:bg-accent/20 transition-colors"
+                className="inline-flex items-center gap-2 mt-4 bg-white/5 border border-white/10 text-white px-5 py-2.5 rounded-xl text-sm font-bold hover:bg-white/10 transition-all"
                 aria-label="Ligar agora para Coopstar Express"
               >
-                <Phone size={14} aria-hidden="true" />
+                <Phone size={14} aria-hidden="true" className="text-accent" />
                 Ligar Agora
               </a>
             </div>

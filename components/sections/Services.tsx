@@ -65,18 +65,18 @@ export default function Services() {
                 key={service.id}
                 variants={cardVariants}
                 aria-labelledby={`service-${service.id}-title`}
-                className={`relative group rounded-2xl p-8 border transition-all duration-300 card-hover overflow-hidden
+                className={`relative group rounded-3xl p-10 border transition-all duration-500 overflow-hidden
                   ${isHighlighted
-                    ? "bg-gradient-primary text-white border-transparent shadow-xl"
-                    : "bg-white border-neutral-200 hover:border-accent/30"
+                    ? "bg-neutral-900 text-white border-transparent shadow-soft-xl scale-105 z-10"
+                    : "bg-white border-neutral-100 shadow-soft-sm hover:shadow-soft-lg hover:border-accent/20"
                   }`}
               >
                 {/* Ícone */}
                 <div
-                  className={`w-14 h-14 rounded-2xl flex items-center justify-center mb-6 transition-colors
+                  className={`w-16 h-16 rounded-2xl flex items-center justify-center mb-8 transition-all duration-300 group-hover:scale-110
                     ${isHighlighted
-                      ? "bg-white/15"
-                      : "bg-primary-600/10 group-hover:bg-accent/10"
+                      ? "bg-white/10"
+                      : "bg-accent/10"
                     }`}
                 >
                   <Icon
@@ -103,8 +103,8 @@ export default function Services() {
                   {service.headline}
                 </p>
                 <p
-                  className={`text-sm leading-relaxed mb-6 ${
-                    isHighlighted ? "text-neutral-200" : "text-neutral-600"
+                  className={`text-base leading-relaxed mb-8 ${
+                    isHighlighted ? "text-neutral-300" : "text-neutral-500"
                   }`}
                 >
                   {service.description}

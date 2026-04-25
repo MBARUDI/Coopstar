@@ -34,8 +34,9 @@ const config: Config = {
           800: "#802A09",
           900: "#4D1805",
         },
-        surface: "#F8FAFC",
+        surface: "#FFFFFF",
         neutral: {
+          950: "#030712",
           900: "#111827",
           800: "#1F2937",
           700: "#374151",
@@ -53,10 +54,14 @@ const config: Config = {
         display: ["Poppins", "system-ui", "sans-serif"],
       },
       boxShadow: {
-        "glow-blue": "0 0 30px rgba(26, 60, 110, 0.25)",
-        "glow-accent": "0 0 30px rgba(255, 107, 53, 0.3)",
-        card: "0 4px 20px rgba(0, 0, 0, 0.08)",
-        "card-hover": "0 8px 40px rgba(0, 0, 0, 0.16)",
+        "soft-sm": "0 1px 2px 0 rgba(0, 0, 0, 0.05)",
+        "soft-md": "0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03)",
+        "soft-lg": "0 10px 15px -3px rgba(0, 0, 0, 0.04), 0 4px 6px -2px rgba(0, 0, 0, 0.02)",
+        "soft-xl": "0 20px 25px -5px rgba(0, 0, 0, 0.04), 0 10px 10px -5px rgba(0, 0, 0, 0.02)",
+        "glow-blue": "0 0 30px rgba(26, 60, 110, 0.15)",
+        "glow-accent": "0 0 30px rgba(255, 107, 53, 0.2)",
+        card: "0 2px 12px rgba(0, 0, 0, 0.04)",
+        "card-hover": "0 20px 40px rgba(0, 0, 0, 0.08)",
       },
       backgroundImage: {
         "gradient-primary":

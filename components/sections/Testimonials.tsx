@@ -10,7 +10,7 @@ export default function Testimonials() {
     <section
       id="depoimentos"
       aria-labelledby="testimonials-heading"
-      className="py-24 bg-gradient-primary relative overflow-hidden"
+      className="py-32 bg-neutral-50 relative overflow-hidden"
     >
       {/* Decoração de fundo */}
       <div className="absolute top-0 left-0 w-64 h-64 bg-white/5 rounded-full blur-3xl pointer-events-none" />
@@ -22,7 +22,7 @@ export default function Testimonials() {
           title="Histórias de"
           highlight="Sucesso"
           subtitle="Empresas que confiam na Coopstar Express para manter seus negócios funcionando sem parar."
-          light
+          light={false}
         />
 
         <div className="grid md:grid-cols-3 gap-8">
@@ -34,12 +34,12 @@ export default function Testimonials() {
               viewport={{ once: true, margin: "-60px" }}
               transition={{ duration: 0.55, delay: i * 0.12 }}
               aria-labelledby={`testimonial-${testimonial.id}-author`}
-              className="glass rounded-2xl p-8 relative"
+              className="bg-white rounded-3xl p-10 relative border border-neutral-100 shadow-soft-sm hover:shadow-soft-lg transition-all duration-300"
             >
               {/* Quote icon */}
               <Quote
-                size={36}
-                className="text-accent/40 mb-5"
+                size={40}
+                className="text-accent mb-6 opacity-20"
                 aria-hidden="true"
               />
 
@@ -60,7 +60,7 @@ export default function Testimonials() {
               </div>
 
               {/* Texto */}
-              <blockquote className="text-neutral-200 leading-relaxed mb-8 text-base italic">
+              <blockquote className="text-neutral-600 leading-relaxed mb-8 text-lg font-medium italic">
                 &ldquo;{testimonial.text}&rdquo;
               </blockquote>
 
@@ -75,11 +75,11 @@ export default function Testimonials() {
                 <div>
                   <p
                     id={`testimonial-${testimonial.id}-author`}
-                    className="font-semibold text-white text-sm"
+                    className="font-bold text-neutral-900 text-sm"
                   >
                     {testimonial.name}
                   </p>
-                  <p className="text-neutral-400 text-xs">
+                  <p className="text-neutral-500 text-xs font-medium uppercase tracking-wider">
                     {testimonial.role} · {testimonial.company}
                   </p>
                 </div>

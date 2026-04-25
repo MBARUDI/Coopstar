@@ -79,8 +79,8 @@ export default function Contact() {
   };
 
   const fieldClass = (error?: string) =>
-    `w-full px-4 py-3 rounded-xl border text-sm transition-colors focus:outline-none focus:ring-2 focus:ring-accent focus:border-accent bg-white
-    ${error ? "border-red-400 bg-red-50" : "border-neutral-200 hover:border-neutral-300"}`;
+    `w-full px-5 py-4 rounded-2xl border text-base transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-accent/20 focus:border-accent bg-neutral-50
+    ${error ? "border-red-300 bg-red-50" : "border-neutral-200 hover:border-neutral-300 focus:bg-white"}`;
 
   return (
     <section
@@ -138,7 +138,7 @@ export default function Contact() {
               >
                 <div className="grid sm:grid-cols-2 gap-5">
                   <div>
-                    <label htmlFor="contact-name" className="block text-sm font-semibold text-neutral-700 mb-1.5">
+                    <label htmlFor="contact-name" className="block text-sm font-bold text-neutral-600 mb-2 uppercase tracking-wide">
                       Nome <span aria-hidden="true" className="text-red-500">*</span>
                     </label>
                     <input
@@ -159,7 +159,7 @@ export default function Contact() {
                   </div>
 
                   <div>
-                    <label htmlFor="contact-company" className="block text-sm font-semibold text-neutral-700 mb-1.5">
+                    <label htmlFor="contact-company" className="block text-sm font-bold text-neutral-600 mb-2 uppercase tracking-wide">
                       Empresa
                     </label>
                     <input
@@ -176,7 +176,7 @@ export default function Contact() {
 
                 <div className="grid sm:grid-cols-2 gap-5">
                   <div>
-                    <label htmlFor="contact-phone" className="block text-sm font-semibold text-neutral-700 mb-1.5">
+                    <label htmlFor="contact-phone" className="block text-sm font-bold text-neutral-600 mb-2 uppercase tracking-wide">
                       Telefone <span aria-hidden="true" className="text-red-500">*</span>
                     </label>
                     <input
@@ -197,7 +197,7 @@ export default function Contact() {
                   </div>
 
                   <div>
-                    <label htmlFor="contact-email" className="block text-sm font-semibold text-neutral-700 mb-1.5">
+                    <label htmlFor="contact-email" className="block text-sm font-bold text-neutral-600 mb-2 uppercase tracking-wide">
                       E-mail <span aria-hidden="true" className="text-red-500">*</span>
                     </label>
                     <input
@@ -219,7 +219,7 @@ export default function Contact() {
                 </div>
 
                 <div>
-                  <label htmlFor="contact-service" className="block text-sm font-semibold text-neutral-700 mb-1.5">
+                  <label htmlFor="contact-service" className="block text-sm font-bold text-neutral-600 mb-2 uppercase tracking-wide">
                     Serviço de interesse
                   </label>
                   <select
@@ -237,7 +237,7 @@ export default function Contact() {
                 </div>
 
                 <div>
-                  <label htmlFor="contact-message" className="block text-sm font-semibold text-neutral-700 mb-1.5">
+                  <label htmlFor="contact-message" className="block text-sm font-bold text-neutral-600 mb-2 uppercase tracking-wide">
                     Mensagem <span aria-hidden="true" className="text-red-500">*</span>
                   </label>
                   <textarea
@@ -261,11 +261,11 @@ export default function Contact() {
                   variant="accent"
                   size="lg"
                   isLoading={isLoading}
-                  className="w-full"
+                  className="w-full rounded-2xl py-8 text-lg font-bold shadow-soft-lg"
                   aria-label="Enviar mensagem de contato"
                 >
-                  <Send size={18} aria-hidden="true" />
-                  Enviar Mensagem
+                  <Send size={20} aria-hidden="true" className="mr-2" />
+                  Enviar Solicitação
                 </Button>
 
                 <p className="text-xs text-neutral-400 text-center">
@@ -291,7 +291,7 @@ export default function Contact() {
             {contactInfo.map(({ icon: Icon, label, value, href }) => (
               <div
                 key={label}
-                className="flex items-start gap-4 p-4 bg-surface rounded-2xl border border-neutral-200 group hover:border-accent/30 transition-colors"
+                className="flex items-center gap-5 p-6 bg-white rounded-3xl border border-neutral-100 shadow-soft-sm group hover:shadow-soft-md transition-all duration-300"
               >
                 <div className="w-10 h-10 bg-primary-600/10 rounded-xl flex items-center justify-center shrink-0 group-hover:bg-accent/10 transition-colors">
                   <Icon size={18} className="text-primary-600 group-hover:text-accent transition-colors" aria-hidden="true" />

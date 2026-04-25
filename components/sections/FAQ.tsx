@@ -34,10 +34,10 @@ function AccordionItem({ faq, isOpen, onToggle, index }: AccordionItemProps) {
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-40px" }}
       transition={{ duration: 0.45, delay: index * 0.07 }}
-      className={`border rounded-2xl overflow-hidden transition-colors duration-200 ${
+      className={`border rounded-[1.5rem] overflow-hidden transition-all duration-300 ${
         isOpen
-          ? "border-accent/40 bg-accent/5"
-          : "border-neutral-200 bg-white hover:border-neutral-300"
+          ? "border-accent/30 bg-accent/5 shadow-soft-md"
+          : "border-neutral-100 bg-white hover:border-accent/20 hover:shadow-soft-sm"
       }`}
     >
       <button
@@ -95,7 +95,7 @@ export default function FAQ() {
     <section
       id="faq"
       aria-labelledby="faq-heading"
-      className="py-24 bg-surface"
+      className="py-32 bg-white"
     >
       {/* JSON-LD FAQ Schema */}
       <script
@@ -112,9 +112,9 @@ export default function FAQ() {
         />
 
         {/* Ícone decorativo */}
-        <div className="flex justify-center mb-10">
-          <div className="w-16 h-16 bg-primary-600/10 rounded-2xl flex items-center justify-center">
-            <HelpCircle size={32} className="text-primary-600" aria-hidden="true" />
+        <div className="flex justify-center mb-12">
+          <div className="w-20 h-20 bg-accent/10 rounded-3xl flex items-center justify-center">
+            <HelpCircle size={40} className="text-accent" aria-hidden="true" />
           </div>
         </div>
 

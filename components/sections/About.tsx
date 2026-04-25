@@ -17,10 +17,10 @@ export default function About() {
     <section
       id="sobre"
       aria-labelledby="about-heading"
-      className="py-24 bg-white"
+      className="py-32 bg-white"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid lg:grid-cols-2 gap-16 items-center">
+        <div className="grid lg:grid-cols-2 gap-20 items-center">
           {/* Texto */}
           <div>
             <SectionTitle
@@ -28,14 +28,14 @@ export default function About() {
               title="Mais que entregas,"
               highlight="soluções"
               subtitle=""
-              centered={false}
+              centered={true}
             />
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-60px" }}
               transition={{ duration: 0.6, delay: 0.15 }}
-              className="space-y-5 text-neutral-600 text-lg leading-relaxed"
+              className="space-y-6 text-neutral-600 text-lg leading-relaxed text-center"
             >
               <p>
                 A <strong className="text-primary-600">Coopstar Express</strong>{" "}
@@ -61,7 +61,7 @@ export default function About() {
           </div>
 
           {/* Stats grid */}
-          <div className="grid grid-cols-2 gap-5">
+          <div className="grid grid-cols-2 gap-6">
             {stats.map((stat, i) => {
               const Icon = iconMap[stat.icon];
               return (
@@ -71,19 +71,19 @@ export default function About() {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, margin: "-60px" }}
                   transition={{ duration: 0.5, delay: i * 0.1 }}
-                  className="group p-6 bg-surface rounded-2xl border border-neutral-200 hover:border-accent/30 hover:shadow-card-hover card-hover"
+                  className="group p-8 bg-white rounded-3xl border border-neutral-100 shadow-soft-sm hover:shadow-soft-lg hover:border-accent/20 transition-all duration-300"
                 >
-                  <div className="w-12 h-12 bg-primary-600/10 rounded-xl flex items-center justify-center mb-4 group-hover:bg-accent/10 transition-colors">
+                  <div className="w-14 h-14 bg-accent/10 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
                     <Icon
-                      size={24}
-                      className="text-primary-600 group-hover:text-accent transition-colors"
+                      size={28}
+                      className="text-accent"
                       aria-hidden="true"
                     />
                   </div>
-                  <div className="font-display text-4xl font-bold text-primary-600 mb-1">
+                  <div className="font-display text-4xl md:text-5xl font-extrabold text-primary-900 mb-2 tracking-tight">
                     {stat.value}
                   </div>
-                  <div className="text-neutral-600 text-sm font-medium">
+                  <div className="text-neutral-500 text-sm font-bold uppercase tracking-widest">
                     {stat.label}
                   </div>
                 </motion.div>

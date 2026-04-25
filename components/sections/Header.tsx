@@ -33,8 +33,8 @@ export default function Header() {
     <>
       <header
         role="banner"
-        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-          scrolled ? "glass-dark shadow-lg py-3" : "bg-transparent py-5"
+        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ease-in-out ${
+          scrolled ? "glass-dark shadow-soft-lg py-2" : "bg-transparent py-6"
         }`}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
@@ -71,9 +71,10 @@ export default function Header() {
                   e.preventDefault();
                   handleNavClick(link.href);
                 }}
-                className="text-neutral-200 hover:text-accent font-medium text-sm transition-colors duration-200 focus-visible:outline-none focus-visible:text-accent"
+                className="relative text-neutral-200 hover:text-white font-medium text-sm transition-colors duration-200 focus-visible:outline-none group/link"
               >
                 {link.label}
+                <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-accent transition-all duration-300 group-hover/link:w-full" />
               </a>
             ))}
           </nav>
